@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BREW Cafe</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+<body>
+    <nav class="navbar">
+        <h2 class="logo">BREW Cafe</h2>
+
+        <button type="button" class="menu-toggle" id="menu-toggle" aria-label="Menu" aria-expanded="false">
+            <i class="fas fa-bars"></i>
+        </button>
+
+        <div class="nav-links">
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#menu">Menu</a>
+            <a href="#offers">Offers</a>
+            <a href="#contact">Contact</a>
+        </div>
+
+        <div class="nav-buttons">
+            <a href="#menu" class="order-btn">Order Now</a>
+            <div class="cart-wrapper">
+                <button type="button" class="cart-link" id="cart-toggle">
+                    <i class="fas fa-shopping-cart"></i>
+                    Cart (<span id="cart-count">0</span>)
+                </button>
+                <div class="cart-panel" id="cart-panel" hidden>
+                    <h3>My Shopping Cart</h3>
+                    <div id="cart-items">
+                        <p class="empty-cart">Your cart is empty.</p>
+                    </div>
+                    <div class="cart-total">
+                        <h3>Total: $<output id="cart-total">0.00</output></h3>
+                        <button type="button" id="checkout-btn">Checkout</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <h1>Start Your Day With Fresh Coffee</h1>
+            <p>Enjoy the perfect cup of coffee made with love and the finest coffee beans.</p>
+            <a href="#menu" class="main-btn">Explore Menu</a>
+        </div>
+        <div class="hero-image">
+            <img src="images/Coffee Beans.png" alt="Fresh Coffee">
+        </div>
+    </section>
+
+    <section class="about" id="about">
+        <div class="about-image">
+            <img src="images/hero.jpg" alt="About Our Cafe">
+        </div>
+        <div class="about-content">
+            <h2>About Us</h2>
+            <p>Welcome to BREW Cafe! We serve fresh and delicious coffee made from high-quality coffee beans. Our goal is to make every coffee moment special.</p>
+        </div>
+    </section>
+
+    <section class="menu" id="menu">
+        <div class="section-title">
+            <h2>Our Menu</h2>
+            <p>Choose your favorite coffee</p>
+        </div>
+        <div class="menu-container">
+            <div class="menu-card">
+                <img src="images/Cappuccino.jpg" alt="Cappuccino">
+                <h3>Cappuccino</h3>
+                <p>$4.50</p>
+                <button class="add-btn" data-name="Cappuccino" data-price="4.50">Add to Cart</button>
+            </div>
+            <div class="menu-card">
+                <img src="images/Iced Coffee.jpg" alt="Iced Coffee">
+                <h3>Iced Coffee</h3>
+                <p>$4.00</p>
+                <button class="add-btn" data-name="Iced Coffee" data-price="4.00">Add to Cart</button>
+            </div>
+            <div class="menu-card">
+                <img src="images/Latte.jpg" alt="Latte">
+                <h3>Latte</h3>
+                <p>$4.50</p>
+                <button class="add-btn" data-name="Latte" data-price="4.50">Add to Cart</button>
+            </div>
+            <div class="menu-card">
+                <img src="images/Espresso.webp" alt="Espresso">
+                <h3>Espresso</h3>
+                <p>$3.00</p>
+                <button class="add-btn" data-name="Espresso" data-price="3.00">Add to Cart</button>
+            </div>
+            <div class="menu-card">
+                <img src="images/Mocha.webp" alt="Mocha">
+                <h3>Mocha</h3>
+                <p>$5.00</p>
+                <button class="add-btn" data-name="Mocha" data-price="5.00">Add to Cart</button>
+            </div>
+            <div class="menu-card">
+                <img src="images/Caramel Latte.webp" alt="Caramel Latte">
+                <h3>Caramel Latte</h3>
+                <p>$5.50</p>
+                <button class="add-btn" data-name="Caramel Latte" data-price="5.50">Add to Cart</button>
+            </div>
+        </div>
+    </section>
+
+    <section class="offers" id="offers">
+        <div class="offer-image">
+            <img src="images/offer coffe.jpg.png" alt="Special Coffee Offer">
+        </div>
+        <div class="offer-content">
+            <h2>Special Offers</h2>
+            <p>Enjoy our special coffee offers and get your favorite drink at a great price!</p>
+            <a href="#menu" class="main-btn">Order Now</a>
+        </div>
+    </section>
+
+    <section class="contact" id="contact">
+        <div class="section-title">
+            <h2>Contact Us</h2>
+            <p>We would love to hear from you!</p>
+        </div>
+        <form id="contactForm">
+            <label for="name">Your Name</label>
+            <input type="text" id="name" placeholder="Enter your name" required>
+            <label for="email">Your Email</label>
+            <input type="email" id="email" placeholder="Enter your email" required>
+            <label for="subject">Subject</label>
+            <input type="text" id="subject" placeholder="Enter subject" required>
+            <label for="message">Your Message</label>
+            <textarea id="message" placeholder="Write your message" required></textarea>
+            <button type="submit">Send Message</button>
+        </form>
+    </section>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <div>
+                <h3>BREW Cafe</h3>
+                <p>Fresh Coffee, Happy Moments.</p>
+            </div>
+            <div>
+                <h3>Quick Links</h3>
+                <a href="#home">Home</a>
+                <a href="#about">About</a>
+                <a href="#menu">Menu</a>
+                <a href="#contact">Contact</a>
+            </div>
+            <div>
+                <h3>Opening Hours</h3>
+                <p>Every Day</p>
+                <p>9:00 AM - 11:00 PM</p>
+            </div>
+            <div class="footer-social">
+                <h3>Follow Me</h3>
+                <a href="https://github.com/mohamedabdel-khaleq" target="_blank" rel="noopener noreferrer">
+                    <i class="fab fa-github"></i> GitHub
+                </a>
+                <a href="https://www.linkedin.com/in/mohamedabdelkhaleq/" target="_blank" rel="noopener noreferrer">
+                    <i class="fab fa-linkedin"></i> LinkedIn
+                </a>
+                <a href="https://www.facebook.com/mohamed.abdelkhalek.77377" target="_blank" rel="noopener noreferrer">
+                    <i class="fab fa-facebook"></i> Facebook
+                </a>
+            </div>
+        </div>
+        <p class="copyright">&copy; 2026 BREW Cafe. All Rights Reserved.</p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
